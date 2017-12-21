@@ -19,4 +19,7 @@ where F is F(s)
 and X is X(s)
 
 
+Refer this to see the outputs display comparison between time domain and frequency domain
+https://github.com/xaviervinu/Simulink/blob/master/Mechanical_model_00.slx
+
 ***
