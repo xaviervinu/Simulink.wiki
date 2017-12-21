@@ -20,6 +20,6 @@ and X is X(s)
 
 
 Refer this to see the outputs display comparison between time domain and frequency domain
-"Model_Basic_MBK":https://github.com/xaviervinu/Simulink/blob/master/Mechanical_model_00.slx
+"Model_Basic_MBK":https://github.com/xaviervinu/Simulink/blob/master/Mechanical_model_00.slx?raw=true
 
 ***
