@@ -1,3 +1,5 @@
+
+***
 Consider this following system
 
 m = Mass 
@@ -16,3 +18,5 @@ F = ms2X+ bsX+ kX
 where F is F(s)
 and X is X(s)
 
+
+***
